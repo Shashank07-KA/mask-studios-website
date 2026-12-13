@@ -1,0 +1,505 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aurelia Estates - Discover thoughtfully selected residential and commercial properties.">
+    <title>Aurelia Estates | Find Your Place</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container nav-container">
+        <a href="#home" class="logo">AURELIA<span>.</span></a>
+
+        <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+        <nav class="nav-menu">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#properties">Properties</a>
+            <a href="#services">Services</a>
+            <a href="#contact" class="nav-button">Contact Us</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="container hero-content">
+            <p class="eyebrow">A MORE THOUGHTFUL WAY TO FIND HOME</p>
+            <h1>Find a place where <span>life happens.</span></h1>
+            <p class="hero-description">
+                Explore thoughtfully presented residential and commercial
+                properties with a property search experience designed around you.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#properties" class="btn btn-primary">Explore Properties</a>
+                <a href="#about" class="btn btn-outline">Discover Aurelia</a>
+            </div>
+
+            <div class="hero-note">
+                <span>RESIDENTIAL</span>
+                <span>COMMERCIAL</span>
+                <span>PROPERTY CONSULTING</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROPERTY SEARCH -->
+    <section class="search-section">
+        <div class="container search-box">
+            <div class="search-heading">
+                <p class="eyebrow">START YOUR SEARCH</p>
+                <h2>What are you looking for?</h2>
+            </div>
+
+            <form id="propertySearch" class="search-form">
+                <div class="form-group">
+                    <label for="propertyType">Property type</label>
+                    <select id="propertyType">
+                        <option value="">All properties</option>
+                        <option value="Residential">Residential</option>
+                        <option value="Commercial">Commercial</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="propertyLocation">Preferred location</label>
+                    <input type="text" id="propertyLocation"
+                           placeholder="Enter a city or area">
+                </div>
+
+                <div class="form-group">
+                    <label for="propertyBudget">Budget range</label>
+                    <select id="propertyBudget">
+                        <option value="">Any budget</option>
+                        <option value="under50">Under ₹50 lakh</option>
+                        <option value="50to100">₹50 lakh – ₹1 crore</option>
+                        <option value="above100">Above ₹1 crore</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Search</button>
+            </form>
+            <p id="searchMessage" class="search-message" aria-live="polite"></p>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+        <div class="container about-grid">
+
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1100&q=85"
+                     alt="Contemporary luxury residential architecture">
+            </div>
+
+            <div class="about-content">
+                <p class="eyebrow">ABOUT AURELIA ESTATES</p>
+                <h2>Property decisions deserve clarity and confidence.</h2>
+
+                <p>
+                    Finding the right property is about more than location
+                    and price. It is about understanding your priorities,
+                    exploring suitable choices and making informed decisions.
+                </p>
+
+                <p>
+                    Aurelia Estates is a fictional real estate brand concept
+                    created to demonstrate a professional property website.
+                    Its design focuses on clear information, elegant
+                    presentation and a straightforward enquiry experience.
+                </p>
+
+                <div class="about-points">
+                    <div><strong>01</strong><span>Clear property information</span></div>
+                    <div><strong>02</strong><span>Organised property discovery</span></div>
+                    <div><strong>03</strong><span>Customer-focused enquiries</span></div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PROPERTIES -->
+    <section class="section properties" id="properties">
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="eyebrow">EXPLORE OUR COLLECTION</p>
+                <h2>Featured Properties</h2>
+                <p>
+                    Explore sample property listings presented in a clean,
+                    easy-to-browse format.
+                </p>
+            </div>
+
+            <div class="property-grid">
+
+                <article class="property-card" data-type="Residential"
+                         data-location="Bengaluru" data-budget="above100">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1000&q=85"
+                             alt="Contemporary luxury villa">
+                        <span class="property-tag">Residential</span>
+                    </div>
+                    <div class="property-info">
+                        <p class="property-location">Bengaluru · Sample listing</p>
+                        <h3>The Contemporary Villa</h3>
+                        <p>Spacious modern architecture with thoughtfully designed interiors.</p>
+                        <div class="property-meta">
+                            <span>4 Bedrooms</span>
+                            <span>3 Bathrooms</span>
+                        </div>
+                        <div class="property-bottom">
+                            <strong>Price on request</strong>
+                            <a href="#contact" class="property-link">Enquire →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="property-card" data-type="Residential"
+                         data-location="Mysuru" data-budget="50to100">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1000&q=85"
+                             alt="Modern residential home">
+                        <span class="property-tag">Residential</span>
+                    </div>
+                    <div class="property-info">
+                        <p class="property-location">Mysuru · Sample listing</p>
+                        <h3>The Garden Residence</h3>
+                        <p>A welcoming home concept with natural light and outdoor spaces.</p>
+                        <div class="property-meta">
+                            <span>3 Bedrooms</span>
+                            <span>2 Bathrooms</span>
+                        </div>
+                        <div class="property-bottom">
+                            <strong>Price on request</strong>
+                            <a href="#contact" class="property-link">Enquire →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="property-card" data-type="Commercial"
+                         data-location="Bengaluru" data-budget="above100">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1000&q=85"
+                             alt="Modern commercial office interior">
+                        <span class="property-tag">Commercial</span>
+                    </div>
+                    <div class="property-info">
+                        <p class="property-location">Bengaluru · Sample listing</p>
+                        <h3>The Business Workspace</h3>
+                        <p>A professional office environment designed for modern businesses.</p>
+                        <div class="property-meta">
+                            <span>Office space</span>
+                            <span>Flexible layout</span>
+                        </div>
+                        <div class="property-bottom">
+                            <strong>Price on request</strong>
+                            <a href="#contact" class="property-link">Enquire →</a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+
+            <p class="demo-note">
+                Portfolio demonstration only. These are illustrative property concepts,
+                not verified listings or available-for-sale properties.
+            </p>
+
+        </div>
+    </section>
+
+    <!-- PROPERTY CATEGORIES -->
+    <section class="section categories">
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="eyebrow">EXPLORE BY CATEGORY</p>
+                <h2>Spaces for Every Purpose</h2>
+            </div>
+
+            <div class="category-grid">
+                <a href="#properties" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=900&q=85"
+                         alt="Residential property">
+                    <div>
+                        <h3>Residential</h3>
+                        <span>Homes and apartments →</span>
+                    </div>
+                </a>
+
+                <a href="#properties" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=900&q=85"
+                         alt="Commercial office space">
+                    <div>
+                        <h3>Commercial</h3>
+                        <span>Workspaces and offices →</span>
+                    </div>
+                </a>
+
+                <a href="#properties" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=85"
+                         alt="Luxury interior design">
+                    <div>
+                        <h3>Luxury Living</h3>
+                        <span>Premium property concepts →</span>
+                    </div>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section services" id="services">
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="eyebrow">WHAT WE OFFER</p>
+                <h2>Property Services</h2>
+                <p>Structured support for different property requirements.</p>
+            </div>
+
+            <div class="service-grid">
+                <article class="service-card">
+                    <span>01</span>
+                    <h3>Property Discovery</h3>
+                    <p>Explore property options according to your preferences and requirements.</p>
+                </article>
+
+                <article class="service-card">
+                    <span>02</span>
+                    <h3>Residential Consulting</h3>
+                    <p>Understand residential property choices and important considerations.</p>
+                </article>
+
+                <article class="service-card">
+                    <span>03</span>
+                    <h3>Commercial Spaces</h3>
+                    <p>Discover workspace concepts suitable for different business needs.</p>
+                </article>
+
+                <article class="service-card">
+                    <span>04</span>
+                    <h3>Property Information</h3>
+                    <p>Review important property details in a clear and organised format.</p>
+                </article>
+
+                <article class="service-card">
+                    <span>05</span>
+                    <h3>Site Visit Enquiries</h3>
+                    <p>Submit an enquiry to discuss a potential property visit.</p>
+                </article>
+
+                <article class="service-card">
+                    <span>06</span>
+                    <h3>Customer Assistance</h3>
+                    <p>Get guidance on the next steps in your property discovery journey.</p>
+                </article>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section class="section why-us">
+        <div class="container why-grid">
+
+            <div class="why-content">
+                <p class="eyebrow">THE AURELIA APPROACH</p>
+                <h2>A better experience begins with better information.</h2>
+                <p>
+                    Property discovery should feel organised, transparent
+                    and straightforward. Our concept brings important
+                    information into one convenient experience.
+                </p>
+
+                <ul>
+                    <li>Easy-to-navigate property presentation</li>
+                    <li>Clear categories and property details</li>
+                    <li>Simple enquiry experience</li>
+                    <li>Responsive design across devices</li>
+                </ul>
+
+                <a href="#contact" class="btn btn-primary">Talk to Our Team</a>
+            </div>
+
+            <div class="why-image">
+                <img src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1100&q=85"
+                     alt="Elegant modern property interior">
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="section process">
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="eyebrow">HOW IT WORKS</p>
+                <h2>Your Property Journey</h2>
+            </div>
+
+            <div class="process-grid">
+                <article>
+                    <span>01</span>
+                    <h3>Explore</h3>
+                    <p>Browse property categories and sample listings.</p>
+                </article>
+
+                <article>
+                    <span>02</span>
+                    <h3>Shortlist</h3>
+                    <p>Identify options that match your requirements.</p>
+                </article>
+
+                <article>
+                    <span>03</span>
+                    <h3>Enquire</h3>
+                    <p>Share your requirements through the enquiry form.</p>
+                </article>
+
+                <article>
+                    <span>04</span>
+                    <h3>Connect</h3>
+                    <p>Discuss the next steps with a verified property professional.</p>
+                </article>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+        <div class="container contact-grid">
+
+            <div class="contact-content">
+                <p class="eyebrow">LET'S CONNECT</p>
+                <h2>Let's find the right direction for your property search.</h2>
+
+                <p>
+                    Have a property requirement or want to learn more?
+                    Send an enquiry using the form.
+                </p>
+
+                <div class="contact-detail">
+                    <strong>Email</strong>
+                    <span>contact@example.com</span>
+                </div>
+
+                <div class="contact-detail">
+                    <strong>Office</strong>
+                    <span>Location details to be configured</span>
+                </div>
+
+                <div class="contact-detail">
+                    <strong>Business Hours</strong>
+                    <span>To be configured by the actual business</span>
+                </div>
+            </div>
+
+            <div class="contact-form-wrapper">
+                <h3>Property Enquiry</h3>
+
+                <form id="propertyEnquiry">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" required
+                               placeholder="Enter your name">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" required
+                               placeholder="Enter your email">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="interest">Property Interest</label>
+                        <select id="interest" required>
+                            <option value="">Select a category</option>
+                            <option>Residential</option>
+                            <option>Commercial</option>
+                            <option>Luxury Living</option>
+                            <option>General Enquiry</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Your Requirements</label>
+                        <textarea id="message" rows="5"
+                                  placeholder="Tell us what you are looking for"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">
+                        Submit Enquiry
+                    </button>
+
+                    <p id="formMessage" class="form-message" aria-live="polite"></p>
+                </form>
+
+                <p class="form-note">
+                    Demonstration form only. No enquiry is sent or stored.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
+
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a href="#home" class="logo">AURELIA<span>.</span></a>
+                <p>
+                    A thoughtfully designed real estate website concept
+                    by MASK STUDIOS.
+                </p>
+            </div>
+
+            <div class="footer-column">
+                <h3>Explore</h3>
+                <a href="#home">Home</a>
+                <a href="#about">About Us</a>
+                <a href="#properties">Properties</a>
+                <a href="#services">Services</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>Contact</h3>
+                <a href="#contact">Property Enquiry</a>
+                <a href="mailto:contact@example.com">Email</a>
+                <a href="#contact">Location Details</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Aurelia Estates. Fictional portfolio demonstration.</p>
+            <p>Designed by MASK STUDIOS · CREATE • ENTERTAIN • INSPIRE</p>
+        </div>
+
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

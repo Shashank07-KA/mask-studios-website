@@ -1,0 +1,503 @@
+
+/* ==============================
+   FORGE INDUSTRIES
+   Premium Industrial Design
+================================ */
+
+:root {
+    --bg: #101214;
+    --bg-light: #191d20;
+    --gold: #c6a15b;
+    --white: #ffffff;
+    --muted: #a9afb3;
+    --border: #303538;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--bg);
+    color: var(--white);
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.container {
+    width: min(1150px, 90%);
+    margin: auto;
+}
+
+.section {
+    padding: 100px 0;
+}
+
+/* HEADER */
+
+.header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10;
+    border-bottom: 1px solid rgba(255,255,255,0.15);
+}
+
+.nav-container {
+    min-height: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.logo span {
+    color: var(--gold);
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    list-style: none;
+}
+
+.nav-menu a {
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-menu a:hover {
+    color: var(--gold);
+}
+
+.nav-menu .nav-contact {
+    border: 1px solid var(--gold);
+    padding: 11px 20px;
+    color: var(--gold);
+}
+
+.menu-toggle {
+    display: none;
+    border: 0;
+    background: transparent;
+    color: white;
+    font-size: 27px;
+    cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 760px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    background:
+        url("https://images.unsplash.com/photo-1567789884554-0b844b597180?auto=format&fit=crop&w=2000&q=85")
+        center/cover no-repeat;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(8,10,11,0.96) 0%,
+        rgba(8,10,11,0.76) 55%,
+        rgba(8,10,11,0.35) 100%
+    );
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    padding-top: 85px;
+}
+
+.eyebrow {
+    color: var(--gold);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: clamp(42px, 6vw, 76px);
+    line-height: 1.15;
+    max-width: 850px;
+    margin-bottom: 25px;
+}
+
+.hero h1 span,
+h2 span {
+    color: var(--gold);
+}
+
+.hero-description {
+    color: #d1d4d5;
+    max-width: 590px;
+    font-size: 17px;
+    margin-bottom: 35px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 15px 25px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    transition: 0.3s;
+}
+
+.btn-gold {
+    background: var(--gold);
+    color: #101214;
+}
+
+.btn-gold:hover {
+    background: #e0c17f;
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    border: 1px solid rgba(255,255,255,0.6);
+    color: white;
+}
+
+.btn-outline:hover {
+    border-color: var(--gold);
+    color: var(--gold);
+}
+
+.hero-label {
+    position: absolute;
+    right: 5%;
+    bottom: 45px;
+    color: rgba(255,255,255,0.7);
+    font-size: 10px;
+    letter-spacing: 4px;
+}
+
+/* ABOUT */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 75px;
+}
+
+.about-image {
+    position: relative;
+}
+
+.about-image img {
+    height: 490px;
+}
+
+.image-label {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    background: var(--gold);
+    color: #101214;
+    padding: 14px 23px;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.about-content h2,
+.section-heading h2,
+.why-content h2,
+.contact h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: clamp(30px, 4vw, 45px);
+    line-height: 1.25;
+    margin-bottom: 25px;
+}
+
+.about-content p:not(.eyebrow) {
+    color: var(--muted);
+    margin-bottom: 18px;
+}
+
+.text-link {
+    display: inline-block;
+    color: var(--gold);
+    font-weight: 700;
+    margin-top: 15px;
+}
+
+/* CAPABILITIES */
+
+.capabilities {
+    background: var(--bg-light);
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 55px;
+}
+
+.section-heading > p:last-child {
+    color: var(--muted);
+}
+
+.capability-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.capability-card {
+    padding: 35px 25px;
+    border: 1px solid var(--border);
+    background: #141719;
+    transition: 0.3s;
+}
+
+.capability-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--gold);
+}
+
+.card-number {
+    color: var(--gold);
+    font-size: 14px;
+    font-weight: 800;
+    margin-bottom: 35px;
+}
+
+.capability-card h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 18px;
+    margin-bottom: 13px;
+}
+
+.capability-card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* PRODUCTS */
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.product-card {
+    background: var(--bg-light);
+    overflow: hidden;
+}
+
+.product-card img {
+    height: 270px;
+    transition: 0.5s;
+}
+
+.product-card:hover img {
+    transform: scale(1.05);
+}
+
+.product-info {
+    padding: 25px;
+}
+
+.product-info span {
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.product-info h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 19px;
+    margin-top: 9px;
+}
+
+/* WHY US */
+
+.why-us {
+    background:
+        linear-gradient(rgba(10,12,13,0.87), rgba(10,12,13,0.9)),
+        url("https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1800&q=85")
+        center/cover fixed;
+}
+
+.why-content {
+    max-width: 750px;
+    text-align: center;
+}
+
+.why-content h2 {
+    font-size: clamp(35px, 5vw, 55px);
+}
+
+.why-content > p:not(.eyebrow) {
+    color: #c5c9cb;
+    margin-bottom: 30px;
+}
+
+/* CONTACT */
+
+.contact {
+    background: var(--bg-light);
+}
+
+.contact-grid {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.contact-grid > div:first-child {
+    max-width: 620px;
+}
+
+.contact-grid > div:first-child > p:last-child {
+    color: var(--muted);
+}
+
+.contact-action p {
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 18px;
+}
+
+/* FOOTER */
+
+.footer {
+    padding: 35px 0;
+    border-top: 1px solid var(--border);
+    text-align: center;
+}
+
+.footer .logo {
+    display: inline-block;
+    margin-bottom: 12px;
+}
+
+.footer p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.footer-credit {
+    margin-top: 10px;
+    font-size: 11px !important;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .capability-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-grid {
+        gap: 35px;
+    }
+}
+
+@media (max-width: 700px) {
+    .section {
+        padding: 75px 0;
+    }
+
+    .nav-container {
+        min-height: 70px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-menu {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        padding: 25px 5%;
+        background: #141719;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 22px;
+    }
+
+    .nav-menu.active {
+        display: flex;
+    }
+
+    .hero {
+        min-height: 680px;
+    }
+
+    .hero-label {
+        display: none;
+    }
+
+    .about-grid,
+    .product-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+        display: grid;
+    }
+
+    .about-image img {
+        height: 330px;
+    }
+
+    .capability-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .product-card img {
+        height: 230px;
+    }
+
+    .contact-grid {
+        gap: 30px;
+    }
+
+    .why-us {
+        background-attachment: scroll;
+    }
+}
